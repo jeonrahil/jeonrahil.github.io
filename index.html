@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rahil Laskar (Abhro) | Portfolio</title>
+
+  <meta
+    name="description"
+    content="Personal portfolio of Rahil Laskar (Abhro) — aspiring engineer, software enthusiast, and builder."
+  />
+
+  <meta name="author" content="Rahil Laskar (Abhro)" />
+  <meta name="theme-color" content="#eef2fb" />
+  <link rel="canonical" href="https://jeonrahil.github.io/" />
+
+  <!-- Open Graph (WhatsApp, WhatsApp Status, LinkedIn, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rahil Laskar (Abhro)" />
+  <meta property="og:url" content="https://jeonrahil.github.io/" />
+  <meta property="og:title" content="Rahil Laskar (Abhro) | Portfolio" />
+  <meta
+    property="og:description"
+    content="Personal portfolio of Rahil Laskar (Abhro) — aspiring engineer, software enthusiast, and builder."
+  />
+  <meta property="og:image" content="https://jeonrahil.github.io/preview.jpg" />
+  <meta property="og:image:secure_url" content="https://jeonrahil.github.io/preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta
+    property="og:image:alt"
+    content="Rahil Laskar (Abhro) — Portfolio Preview"
+  />
+
+  <!-- Twitter / X Large Summary Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://jeonrahil.github.io/" />
+  <meta name="twitter:title" content="Rahil Laskar (Abhro) | Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Personal portfolio of Rahil Laskar (Abhro) — aspiring engineer, software enthusiast, and builder."
+  />
+  <meta name="twitter:image" content="https://jeonrahil.github.io/preview.jpg" />
+  <meta
+    name="twitter:image:alt"
+    content="Rahil Laskar (Abhro) — Portfolio Preview"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css?v=13" />
+  <link rel="icon" href="20241225_194524(2).jpg" type="image/jpeg" />
+
+  <!-- Restore saved theme and snowfall preference before page renders -->
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme === "dark" || savedTheme === "light") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+
+        const savedSnow = localStorage.getItem("snow");
+        if (savedSnow !== "on") {
+          document.documentElement.setAttribute("data-snow", "off");
+        }
+      } catch (error) {
+        // Fall back to defaults if storage is unavailable.
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <!-- Cat Loading Screen (Tap anywhere to skip) -->
+  <div
+    id="loading-screen"
+    class="loading-screen"
+    role="button"
+    tabindex="0"
+    aria-label="Loading screen. Tap anywhere to skip."
+  >
+    <div class="loader-content">
+      <div class="loader-status">
+        <span class="status-dot"></span>
+        SYSTEM INITIALIZING
+      </div>
+
+      <video
+        class="loading-cat"
+        width="220"
+        height="180"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-label="Loading cat animation"
+      >
+        <source src="cat-loading.mp4" type="video/mp4" />
+      </video>
+
+      <h2>Initiating the connection with Abhro...</h2>
+
+      <p id="loading-message">
+        Connecting paws to server...
+      </p>
+
+      <div class="loading-track">
+        <div class="loading-progress"></div>
+      </div>
+
+      <span class="loading-footer">
+        TAP ANYWHERE TO SKIP · ESTABLISHING CONNECTION
+      </span>
+    </div>
+  </div>
+
+  <div class="snow-container" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="profile">
+        <img
+          src="20241225_194524(2).jpg"
+          alt="Rahil Laskar"
+          class="profile-photo"
+          width="104"
+          height="104"
+        />
+
+        <div class="profile-info">
+          <h1>Rahil Laskar (Abhro)</h1>
+          <p class="subtitle">Aspiring Engineer &amp; Builder</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <!-- Call cat to next card button (visual only, no audio) -->
+        <button
+          id="cat-toggle"
+          class="icon-btn cat-toggle"
+          type="button"
+          data-tooltip="Call cat"
+          aria-label="Call cat to next section"
+        >
+          <svg
+            class="icon-cat"
+            xmlns="http://www.w3.org/2000/svg"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 4 L6.5 6.8 C7.8 5.7 9.8 5 12 5 C14.2 5 16.2 5.7 17.5 6.8 L20 4 V10.5 C20 15.2 16.4 19 12 19 C7.6 19 4 15.2 4 10.5 Z"></path>
+            <circle cx="9.3" cy="11.5" r="0.9" fill="currentColor" stroke="none"></circle>
+            <circle cx="14.7" cy="11.5" r="0.9" fill="currentColor" stroke="none"></circle>
+            <path d="M10.5 14.3 Q12 15.5 13.5 14.3"></path>
+            <path d="M2.5 12.5 H5"></path>
+            <path d="M19 12.5 H21.5"></path>
+          </svg>
+        </button>
+
+        <!-- Snowfall toggle -->
+        <button
+          id="snow-toggle"
+          class="icon-btn snow-toggle"
+          type="button"
+          data-tooltip="Snow: On"
+          aria-label="Turn snowfall off"
+          aria-pressed="true"
+        >
+          <svg
+            class="icon-snow"
+            xmlns="http://www.w3.org/2000/svg"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="2" x2="22" y1="12" y2="12"></line>
+            <line x1="12" x2="12" y1="2" y2="22"></line>
+            <path d="m20 16-4-4 4-4"></path>
+            <path d="m4 8 4 4-4 4"></path>
+            <path d="m16 4-4 4-4-4"></path>
+            <path d="m8 20 4-4 4 4"></path>
+            <line class="icon-snow-slash" x1="3" y1="21" x2="21" y2="3"></line>
+          </svg>
+        </button>
+
+        <!-- Theme toggle -->
+        <button
+          id="theme-toggle"
+          class="icon-btn theme-toggle"
+          type="button"
+          data-tooltip="Switch to dark"
+          aria-label="Switch color theme"
+        >
+          <!-- Sun icon -->
+          <svg
+            class="icon-sun"
+            xmlns="http://www.w3.org/2000/svg"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+
+          <!-- Moon icon -->
+          <svg
+            class="icon-moon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="19"
+            height="19"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Card-Perched Cat Companion -->
+    <div id="card-cat" class="card-cat">
+      <span
+        id="meow-bubble"
+        class="meow-bubble"
+        role="status"
+        aria-live="polite"
+      ></span>
+
+      <!-- Floating Zzz indicator when cat naps -->
+      <span class="cat-zzz" aria-hidden="true">
+        <span>z</span>
+        <span>Z</span>
+        <span>z</span>
+      </span>
+
+      <button
+        id="cat-pet-btn"
+        class="cat-pet-btn"
+        type="button"
+        aria-label="Pet the cat sitting on the card"
+      >
+        <span class="cat-hop-wrap">
+          <svg
+            class="cat-companion-svg"
+            width="46"
+            height="42"
+            viewBox="0 0 56 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <!-- Gently swishing tail -->
+            <path
+              class="cat-tail"
+              d="M38 38 C47 37, 51 29, 47 22 C45 19, 42 20, 43 23"
+              stroke="currentColor"
+              stroke-width="3.6"
+              stroke-linecap="round"
+            />
+
+            <!-- Sitting body -->
+            <path
+              d="M16 41 C15 31, 18 24, 26 24 C34 24, 38 31, 37 41 Z"
+              fill="var(--cat-body)"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+
+            <!-- Head + ears -->
+            <path
+              d="M15 11 L18.5 15.2 C20.7 13.9 23.3 13.2 26 13.2 C28.7 13.2 31.3 13.9 33.5 15.2 L37 11 V20.5 C37 26.2 32.1 30.5 26 30.5 C19.9 30.5 15 26.2 15 20.5 Z"
+              fill="var(--cat-body)"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+
+            <!-- Inner ears -->
+            <path d="M17.5 14 L19.5 16.3 L17.5 17.5 Z" fill="var(--accent)" opacity="0.7" />
+            <path d="M34.5 14 L32.5 16.3 L34.5 17.5 Z" fill="var(--accent)" opacity="0.7" />
+
+            <!-- Awake blinking eyes -->
+            <g class="cat-eyes">
+              <circle cx="22" cy="21.5" r="1.45" fill="currentColor" />
+              <circle cx="30" cy="21.5" r="1.45" fill="currentColor" />
+            </g>
+
+            <!-- Closed sleepy eyes (visible during Zzz nap mode) -->
+            <g class="cat-sleep-eyes">
+              <path
+                d="M20.3 21.6 Q22 23.1 23.7 21.6"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <path
+                d="M28.3 21.6 Q30 23.1 31.7 21.6"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </g>
+
+            <!-- Nose & smile -->
+            <path
+              d="M24.3 24.8 Q26 26.3 27.7 24.8"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+
+            <!-- Whiskers -->
+            <path d="M12.5 22.2 H16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.75" />
+            <path d="M12.5 24.8 H16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.75" />
+            <path d="M36 22.2 H39.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.75" />
+            <path d="M36 24.8 H39.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.75" />
+
+            <!-- Front paws resting over the glass card top rim -->
+            <ellipse
+              cx="21.5"
+              cy="41.5"
+              rx="3.4"
+              ry="2.5"
+              fill="var(--cat-body)"
+              stroke="currentColor"
+              stroke-width="1.9"
+            />
+            <ellipse
+              cx="30.5"
+              cy="41.5"
+              rx="3.4"
+              ry="2.5"
+              fill="var(--cat-body)"
+              stroke="currentColor"
+              stroke-width="1.9"
+            />
+          </svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="glass-card">
+      <span class="card-cat-rim" aria-hidden="true"></span>
+      <h2>About</h2>
+      <p>
+        Hi, I'm Rahil. I'm focused on learning how software and
+        systems are designed, built, and scaled from the ground up.
+      </p>
+      <p>
+        Right now, I'm spending my time strengthening my core
+        engineering fundamentals and building small experiments
+        to turn ideas into working code.
+      </p>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests" class="glass-card">
+      <span class="card-cat-rim" aria-hidden="true"></span>
+      <h2>Engineering Interests</h2>
+      <ul class="tags">
+        <li>Software Engineering</li>
+        <li>Web Systems</li>
+        <li>Problem Solving &amp; Algorithms</li>
+        <li>System Design</li>
+        <li>Open Source</li>
+      </ul>
+    </section>
+
+    <!-- Connect -->
+    <section id="contact" class="glass-card">
+      <span class="card-cat-rim" aria-hidden="true"></span>
+      <h2>Connect</h2>
+      <ul class="links">
+        <li>
+          <a
+            href="https://instagram.com/rahil.laskar07"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              class="link-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+            <svg
+              class="link-arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://github.com/jeonrahil"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              class="link-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            <span>GitHub</span>
+            <svg
+              class="link-arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="https://linkedin.com/in/rahillaskar"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              class="link-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn</span>
+            <svg
+              class="link-arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </li>
+
+        <li>
+          <a href="mailto:tryrahil@gmail.com">
+            <svg
+              class="link-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Email</span>
+            <svg
+              class="link-arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; <span id="year"></span> Rahil Laskar (Abhro). Built with curiosity.</p>
+    </footer>
+  </main>
+
+  <!-- Theme, liquid glass refraction, 3D tilt, sleepy roaming cat, snow settling, and Easter eggs -->
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const container = document.querySelector(".container");
+      const loader = document.getElementById("loading-screen");
+      const toggleBtn = document.getElementById("theme-toggle");
+      const snowToggleBtn = document.getElementById("snow-toggle");
+      const catToggleBtn = document.getElementById("cat-toggle");
+      const cardCat = document.getElementById("card-cat");
+      const catPetBtn = document.getElementById("cat-pet-btn");
+      const meowBubble = document.getElementById("meow-bubble");
+      const snowContainer = document.querySelector(".snow-container");
+      const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+      const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+      const desktopPointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      let isPageEntered = !loader;
+      let hasCatArrived = false;
+
+      /* =========================================
+         THEME SWITCHER
+      ========================================= */
+      function getCurrentTheme() {
+        const explicitTheme = root.getAttribute("data-theme");
+        if (explicitTheme === "dark" || explicitTheme === "light") {
+          return explicitTheme;
+        }
+        return systemDark.matches ? "dark" : "light";
+      }
+
+      function updateThemeUI() {
+        const theme = getCurrentTheme();
+        const nextLabel =
+          theme === "dark" ? "Switch to light" : "Switch to dark";
+
+        if (toggleBtn) {
+          toggleBtn.setAttribute("aria-label", nextLabel);
+          toggleBtn.setAttribute("data-tooltip", nextLabel);
+        }
+
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute(
+            "content",
+            theme === "dark" ? "#0d1322" : "#eef2fb"
+          );
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", () => {
+          const nextTheme = getCurrentTheme() === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", nextTheme);
+
+          try {
+            localStorage.setItem("theme", nextTheme);
+          } catch (error) {
+            // Theme still works for the current page session.
+          }
+
+          updateThemeUI();
+        });
+      }
+
+      if (systemDark.addEventListener) {
+        systemDark.addEventListener("change", updateThemeUI);
+      }
+
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+      updateThemeUI();
+
+      /* =========================================
+         LIQUID GLASS REFRACTION, PILL GLOW & 3D CARD TILT
+      ========================================= */
+      const glowItems = document.querySelectorAll(".tags li, .links a");
+      const glassCards = Array.from(document.querySelectorAll(".glass-card"));
+
+      if (desktopPointer.matches && !reducedMotion.matches) {
+        glowItems.forEach((item) => {
+          item.addEventListener("mousemove", (event) => {
+            const rect = item.getBoundingClientRect();
+            item.style.setProperty("--glow-x", `${event.clientX - rect.left}px`);
+            item.style.setProperty("--glow-y", `${event.clientY - rect.top}px`);
+          });
+        });
+
+        glassCards.forEach((card) => {
+          card.addEventListener("mousemove", (event) => {
+            const rect = card.getBoundingClientRect();
+            const relX = event.clientX - rect.left;
+            const relY = event.clientY - rect.top;
+
+            card.style.setProperty("--card-x", `${relX}px`);
+            card.style.setProperty("--card-y", `${relY}px`);
+
+            if (!isPageEntered) return;
+
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const maxTilt = 1.8;
+
+            const rotateY = ((relX - centerX) / centerX) * maxTilt;
+            const rotateX = ((centerY - relY) / centerY) * maxTilt;
+
+            card.style.transform =
+              `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-2px)`;
+          });
+
+          card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+          });
+        });
+      }
+
+      /* =========================================
+         ROAMING CAT, SLEEPY ZZZ NAP, PAW LIGHT & LASER
+      ========================================= */
+      const meowLines = [
+        "Abhro has a type... Abhrika. 💗",
+        "Abhrika = Abhro's weakness. 👀",
+        "He's lowkey obsessed with Her. 🤭",
+        "Abhrika makes Abhro smile. ❤️",
+        "His favourite notification? Hers. 💌",
+        "Abhro.exe crashes around Her. 💻",
+        "One Abhrika, infinite butterflies. 🦋"
+      ];
+      const wakeUpLines = [
+        "5 more minutes... 😴",
+        "*yawn*... oh, hi! 🐱",
+        "Dreaming of Abhrika... 💤💗"
+      ];
+      let meowIndex = 0;
+      let wakeIndex = 0;
+      let meowTimeout = null;
+      let wanderInterval = null;
+      let entranceHopTimer = null;
+      let napTimer = null;
+      let isCatHovered = false;
+      let isCatSleeping = false;
+      let lightTrackRaf = null;
+      let lightTrackEndTime = 0;
+
+      // Live cat light coordinates for snowflake interactions & melting
+      let catLightClientX = -1000;
+      let catLightClientY = -1000;
+
+      // Track current card index & horizontal ratio along card's top rim (0..1)
+      let currentCardIndex = 0;
+      let currentXRatio = 0.84;
+      let lastLeft = null;
+
+      function meltSettledSnowNearCat() {
+        if (!hasCatArrived) return;
+        const meltRadius = 96;
+        const settledFlakes = document.querySelectorAll(
+          ".settled-snowflake:not(.is-melting)"
+        );
+
+        settledFlakes.forEach((flake) => {
+          const rect = flake.getBoundingClientRect();
+          const flakeX = rect.left + rect.width / 2;
+          const flakeY = rect.top + rect.height / 2;
+          if (Math.hypot(catLightClientX - flakeX, catLightClientY - flakeY) < meltRadius) {
+            flake.classList.add("is-melting");
+            setTimeout(() => flake.remove(), 450);
+          }
+        });
+      }
+
+      function updateCatLight() {
+        if (!cardCat || !glassCards.length) return;
+
+        const catGraphic = cardCat.querySelector(".cat-companion-svg") || cardCat;
+        const catRect = catGraphic.getBoundingClientRect();
+        catLightClientX = catRect.left + catRect.width / 2;
+        catLightClientY = catRect.bottom - 4;
+
+        glassCards.forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          const relX = catLightClientX - rect.left;
+          const relY = catLightClientY - rect.top;
+
+          const distFromTopRim = Math.abs(relY);
+          const intensity = Math.max(0, 1 - distFromTopRim / 150);
+
+          card.style.setProperty("--cat-light-x", `${relX.toFixed(1)}px`);
+          card.style.setProperty("--cat-light-y", `${relY.toFixed(1)}px`);
+          card.style.setProperty("--cat-light-opacity", intensity.toFixed(3));
+        });
+
+        meltSettledSnowNearCat();
+      }
+
+      function trackCatLightFor(durationMs = 1650) {
+        updateCatLight();
+        if (reducedMotion.matches) return;
+
+        lightTrackEndTime = Math.max(
+          lightTrackEndTime,
+          performance.now() + durationMs
+        );
+        if (lightTrackRaf !== null) return;
+
+        const step = (now) => {
+          updateCatLight();
+          if (now < lightTrackEndTime) {
+            lightTrackRaf = requestAnimationFrame(step);
+          } else {
+            lightTrackRaf = null;
+          }
+        };
+
+        lightTrackRaf = requestAnimationFrame(step);
+      }
+
+      function scheduleCatNap(delayMs = 8500) {
+        clearTimeout(napTimer);
+        if (!cardCat || !hasCatArrived || reducedMotion.matches) return;
+
+        napTimer = setTimeout(() => {
+          if (!isCatHovered && isPageEntered && hasCatArrived) {
+            isCatSleeping = true;
+            cardCat.classList.add("is-sleeping");
+          }
+        }, delayMs);
+      }
+
+      function wakeCat(announce = false) {
+        clearTimeout(napTimer);
+        const wasSleeping = isCatSleeping;
+        isCatSleeping = false;
+
+        if (cardCat) {
+          cardCat.classList.remove("is-sleeping");
+        }
+
+        if (wasSleeping && announce) {
+          const line = wakeUpLines[wakeIndex % wakeUpLines.length];
+          wakeIndex += 1;
+          showCatBubble(line);
+        }
+
+        return wasSleeping;
+      }
+
+      function spawnPawPrints(originEl, count = 2) {
+        if (reducedMotion.matches || !originEl) return;
+
+        const rect = originEl.getBoundingClientRect();
+        for (let i = 0; i < count; i++) {
+          const paw = document.createElement("span");
+          paw.className = "floating-paw";
+          paw.textContent = "🐾";
+          paw.setAttribute("aria-hidden", "true");
+
+          const spread = count > 2 ? 42 : 12;
+          const offsetX =
+            (i % 2 === 0 ? -1 : 1) * (8 + Math.random() * spread);
+          paw.style.left = `${rect.left + rect.width / 2 + offsetX}px`;
+          paw.style.top = `${rect.top + 4 - Math.random() * 8}px`;
+          paw.style.animationDelay = `${i * 85}ms`;
+
+          document.body.appendChild(paw);
+          paw.addEventListener("animationend", () => paw.remove(), { once: true });
+        }
+      }
+
+      function showCatBubble(text, pawCount = 2) {
+        if (!meowBubble || !cardCat) return;
+
+        meowBubble.textContent = text;
+        meowBubble.classList.remove("is-visible");
+        cardCat.classList.remove("is-meowing");
+
+        void meowBubble.offsetWidth;
+
+        meowBubble.classList.add("is-visible");
+        cardCat.classList.add("is-meowing");
+        spawnPawPrints(catPetBtn || cardCat, pawCount);
+
+        clearTimeout(meowTimeout);
+        meowTimeout = setTimeout(() => {
+          meowBubble.classList.remove("is-visible");
+          cardCat.classList.remove("is-meowing");
+        }, 2150);
+      }
+
+      function triggerMeow(pawCount = 2) {
+        const wokeFromNap = wakeCat(true);
+        scheduleCatNap(9500);
+        if (wokeFromNap) return;
+
+        const line = meowLines[meowIndex % meowLines.length];
+        meowIndex += 1;
+        showCatBubble(line, pawCount);
+      }
+
+      function getCardHorizontalMetrics(targetCard) {
+        const cardRect = targetCard.getBoundingClientRect();
+        const catWidth = 46;
+        const pad = 26;
+        const minX = pad;
+        const maxX = Math.max(minX, cardRect.width - catWidth - pad);
+        return { cardRect, catWidth, minX, maxX };
+      }
+
+      function placeCatOnCard(cardIdx, xRatio, animateHop = false) {
+        if (!cardCat || !container || !glassCards.length) return;
+
+        const safeIdx = ((cardIdx % glassCards.length) + glassCards.length) % glassCards.length;
+        const targetCard = glassCards[safeIdx];
+        const containerRect = container.getBoundingClientRect();
+        const { cardRect, minX, maxX } = getCardHorizontalMetrics(targetCard);
+
+        const catHeight = 42;
+        const clampedRatio = Math.min(1, Math.max(0, xRatio));
+
+        const targetLeft =
+          (cardRect.left - containerRect.left) + minX + (maxX - minX) * clampedRatio;
+        const targetTop =
+          (cardRect.top - containerRect.top) - catHeight + 4;
+
+        if (lastLeft !== null && Math.abs(targetLeft - lastLeft) > 8) {
+          cardCat.classList.toggle("is-flipped", targetLeft < lastLeft);
+        }
+
+        if (animateHop) {
+          clearTimeout(entranceHopTimer);
+          wakeCat(false);
+          cardCat.classList.remove("is-arriving");
+          cardCat.classList.add("is-ready");
+          hasCatArrived = true;
+
+          if (!reducedMotion.matches) {
+            cardCat.classList.remove("is-hopping");
+            void cardCat.offsetWidth;
+            cardCat.classList.add("is-hopping");
+          }
+
+          scheduleCatNap(10000);
+        }
+
+        cardCat.style.left = `${targetLeft}px`;
+        cardCat.style.top = `${targetTop}px`;
+        if (hasCatArrived) {
+          cardCat.classList.add("is-ready");
+        }
+
+        currentCardIndex = safeIdx;
+        currentXRatio = clampedRatio;
+        lastLeft = targetLeft;
+
+        trackCatLightFor(animateHop ? 1650 : 120);
+      }
+
+      function hopToNextSpot() {
+        if (!glassCards.length) return;
+        const nextIdx = (currentCardIndex + 1) % glassCards.length;
+        const nextRatio = nextIdx % 2 === 1 ? 0.22 + Math.random() * 0.2 : 0.68 + Math.random() * 0.22;
+        placeCatOnCard(nextIdx, nextRatio, true);
+      }
+
+      function summonCatWithLaser(cardIdx, clientX) {
+        if (!glassCards[cardIdx]) return;
+
+        const targetCard = glassCards[cardIdx];
+        const { cardRect, catWidth, minX, maxX } = getCardHorizontalMetrics(targetCard);
+        const span = Math.max(1, maxX - minX);
+        const desiredLeftInCard = clientX - cardRect.left - catWidth / 2;
+        const clampedRatio = Math.min(1, Math.max(0, (desiredLeftInCard - minX) / span));
+
+        const dotX = minX + span * clampedRatio + catWidth / 2;
+        targetCard.querySelectorAll(".laser-dot").forEach((el) => el.remove());
+
+        const laserDot = document.createElement("span");
+        laserDot.className = "laser-dot";
+        laserDot.setAttribute("aria-hidden", "true");
+        laserDot.style.left = `${dotX}px`;
+        targetCard.appendChild(laserDot);
+
+        setTimeout(() => {
+          laserDot.classList.add("is-fading");
+          setTimeout(() => laserDot.remove(), 300);
+        }, 1450);
+
+        placeCatOnCard(cardIdx, clampedRatio, true);
+        triggerMeow();
+      }
+
+      if (cardCat && glassCards.length) {
+        requestAnimationFrame(() => {
+          placeCatOnCard(0, currentXRatio, false);
+        });
+
+        if ("ResizeObserver" in window && container) {
+          const ro = new ResizeObserver(() => {
+            placeCatOnCard(currentCardIndex, currentXRatio, false);
+          });
+          ro.observe(container);
+        } else {
+          window.addEventListener("resize", () => {
+            placeCatOnCard(currentCardIndex, currentXRatio, false);
+          });
+        }
+
+        glassCards.forEach((card, idx) => {
+          card.addEventListener("dblclick", (event) => {
+            if (event.target.closest("a, button")) return;
+            summonCatWithLaser(idx, event.clientX);
+          });
+
+          let lastTapTime = 0;
+          let lastTapX = 0;
+          let lastTapY = 0;
+
+          card.addEventListener(
+            "touchend",
+            (event) => {
+              if (event.target.closest("a, button") || event.changedTouches.length !== 1) {
+                return;
+              }
+              const touch = event.changedTouches[0];
+              const now = performance.now();
+              const dist = Math.hypot(touch.clientX - lastTapX, touch.clientY - lastTapY);
+
+              if (now - lastTapTime < 320 && dist < 30) {
+                lastTapTime = 0;
+                summonCatWithLaser(idx, touch.clientX);
+              } else {
+                lastTapTime = now;
+                lastTapX = touch.clientX;
+                lastTapY = touch.clientY;
+              }
+            },
+            { passive: true }
+          );
+        });
+
+        catPetBtn.addEventListener("mouseenter", () => {
+          isCatHovered = true;
+          hopToNextSpot();
+          triggerMeow();
+        });
+
+        catPetBtn.addEventListener("mouseleave", () => {
+          isCatHovered = false;
+          scheduleCatNap(8500);
+        });
+
+        catPetBtn.addEventListener("click", () => {
+          hopToNextSpot();
+          triggerMeow();
+        });
+
+        if (catToggleBtn) {
+          catToggleBtn.addEventListener("click", () => {
+            hopToNextSpot();
+            triggerMeow();
+          });
+        }
+
+        // Idle wander cycle (lets the cat take an 8.5s nap before hopping)
+        if (!reducedMotion.matches) {
+          wanderInterval = setInterval(() => {
+            if (!document.hidden && !isCatHovered && isPageEntered && hasCatArrived) {
+              hopToNextSpot();
+            }
+          }, 18500);
+        }
+      }
+
+      /* =========================================
+         SECRET EASTER EGGS ("abhrika" & "meow" + MOBILE GESTURES)
+      ========================================= */
+      function spawnEasterShower(symbols, count = 20) {
+        if (reducedMotion.matches) return;
+
+        for (let i = 0; i < count; i++) {
+          const item = document.createElement("span");
+          item.className = "easter-particle";
+          item.textContent = symbols[i % symbols.length];
+          item.setAttribute("aria-hidden", "true");
+
+          item.style.left = `${6 + Math.random() * 88}vw`;
+          item.style.fontSize = `${14 + Math.random() * 12}px`;
+          item.style.animationDelay = `${i * 55}ms`;
+          item.style.animationDuration = `${1.9 + Math.random() * 0.9}s`;
+
+          document.body.appendChild(item);
+          item.addEventListener("animationend", () => item.remove(), { once: true });
+        }
+      }
+
+      function triggerAbhrikaEasterEgg() {
+        spawnEasterShower(["💗", "🦋", "✨", "💖"], 22);
+        if (glassCards.length) {
+          placeCatOnCard(0, 0.5, true);
+        }
+        wakeCat(false);
+        showCatBubble("Abhrika detected! Abhro's heart rate: 📈💗", 5);
+        scheduleCatNap(11000);
+      }
+
+      function triggerMeowEasterEgg() {
+        spawnEasterShower(["🐾", "🐱", "✨"], 14);
+        wakeCat(false);
+        showCatBubble("Meow symphony unlocked! 🐾🎶", 6);
+        scheduleCatNap(9500);
+      }
+
+      // Desktop keyboard buffer ("abhrika" & "meow")
+      let secretBuffer = "";
+      window.addEventListener("keydown", (event) => {
+        if (event.ctrlKey || event.metaKey || event.altKey) return;
+        const tag = event.target && event.target.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || (event.target && event.target.isContentEditable)) {
+          return;
+        }
+        if (event.key.length !== 1) return;
+
+        secretBuffer = (secretBuffer + event.key.toLowerCase()).slice(-16);
+
+        if (secretBuffer.endsWith("abhrika")) {
+          secretBuffer = "";
+          triggerAbhrikaEasterEgg();
+        } else if (secretBuffer.endsWith("meow")) {
+          secretBuffer = "";
+          triggerMeowEasterEgg();
+        }
+      });
+
+      // Mobile / Touch Gesture 1: 5 rapid taps on profile photo -> "abhrika" Easter egg
+      const profilePhoto = document.querySelector(".profile-photo");
+      if (profilePhoto) {
+        let photoTapCount = 0;
+        let photoTapReset = null;
+
+        profilePhoto.addEventListener("click", () => {
+          photoTapCount += 1;
+          clearTimeout(photoTapReset);
+
+          if (photoTapCount >= 5) {
+            photoTapCount = 0;
+            triggerAbhrikaEasterEgg();
+          } else {
+            photoTapReset = setTimeout(() => {
+              photoTapCount = 0;
+            }, 1800);
+          }
+        });
+      }
+
+      // Mobile / Touch Gesture 2: Long-press on cat (~550ms) -> "meow" Easter egg
+      if (catPetBtn) {
+        let catHoldTimer = null;
+
+        catPetBtn.addEventListener(
+          "touchstart",
+          () => {
+            clearTimeout(catHoldTimer);
+            catHoldTimer = setTimeout(() => {
+              triggerMeowEasterEgg();
+            }, 550);
+          },
+          { passive: true }
+        );
+
+        ["touchend", "touchcancel", "touchmove"].forEach((evt) => {
+          catPetBtn.addEventListener(
+            evt,
+            () => clearTimeout(catHoldTimer),
+            { passive: true }
+          );
+        });
+      }
+
+      /* =========================================
+         PROFILE PHOTO 3D TILT
+      ========================================= */
+      if (profilePhoto && desktopPointer.matches && !reducedMotion.matches) {
+        profilePhoto.addEventListener("mousemove", (event) => {
+          const rect = profilePhoto.getBoundingClientRect();
+          const x = event.clientX - rect.left;
+          const y = event.clientY - rect.top;
+
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateY = ((x - centerX) / centerX) * 10;
+          const rotateX = ((centerY - y) / centerY) * 10;
+
+          profilePhoto.style.transform =
+            `perspective(500px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.06)`;
+        });
+
+        profilePhoto.addEventListener("mouseleave", () => {
+          profilePhoto.style.transform =
+            "perspective(500px) rotateX(0) rotateY(0) scale(1)";
+        });
+      }
+
+      /* =========================================
+         INTERACTIVE SNOW PARTICLES (SETTLING & CAT-LIGHT MELTING)
+      ========================================= */
+      const snowSymbols = ["❄", "❅", "❆", "✧"];
+      const snowflakes = [];
+      const particleCount = window.innerWidth < 600 ? 14 : 32;
+
+      let snowInitialized = false;
+      let animationFrameId = null;
+      let mouseX = -1000;
+      let mouseY = -1000;
+      let lastSettleTime = 0;
+
+      function isSnowEnabled() {
+        if (reducedMotion.matches) return false;
+        return root.getAttribute("data-snow") !== "off";
+      }
+
+      function initSnowflakes() {
+        if (snowInitialized || !snowContainer) return;
+
+        for (let i = 0; i < particleCount; i++) {
+          const flake = document.createElement("span");
+          flake.className = "snowflake";
+          flake.textContent =
+            snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+          const size = Math.random() * 12 + 8;
+          const duration = Math.random() * 12 + 10;
+          const delay = Math.random() * -20;
+
+          flake.style.left = Math.random() * 100 + "%";
+          flake.style.fontSize = size + "px";
+          flake.style.animationDuration = duration + "s";
+          flake.style.animationDelay = delay + "s";
+
+          snowContainer.appendChild(flake);
+          snowflakes.push(flake);
+        }
+
+        snowInitialized = true;
+      }
+
+      function spawnSettledSnowflake(card, relX, symbol, fontSize) {
+        if (reducedMotion.matches || !card) return;
+        const activeSettled = document.querySelectorAll(".settled-snowflake").length;
+        if (activeSettled >= 10) return;
+
+        const settled = document.createElement("span");
+        settled.className = "settled-snowflake";
+        settled.textContent = symbol;
+        settled.setAttribute("aria-hidden", "true");
+        settled.style.left = `${relX.toFixed(1)}px`;
+        settled.style.fontSize = fontSize || "11px";
+
+        card.appendChild(settled);
+
+        setTimeout(() => {
+          settled.classList.add("is-melting");
+          setTimeout(() => settled.remove(), 450);
+        }, 2600);
+      }
+
+      function interactWithSnow() {
+        if (!isSnowEnabled()) {
+          animationFrameId = null;
+          return;
+        }
+
+        const interactionRadius = 90;
+        const catLightRadius = 115;
+        const now = performance.now();
+        const cardRects = isPageEntered
+          ? glassCards.map((card) => card.getBoundingClientRect())
+          : [];
+
+        snowflakes.forEach((flake) => {
+          const rect = flake.getBoundingClientRect();
+          const centerX = rect.left + rect.width / 2;
+          const centerY = rect.top + rect.height / 2;
+
+          let pushX = 0;
+          let pushY = 0;
+          let nearMouse = false;
+
+          if (desktopPointer.matches) {
+            const distance = Math.hypot(mouseX - centerX, mouseY - centerY);
+            if (distance < interactionRadius) {
+              nearMouse = true;
+              const angle = Math.atan2(centerY - mouseY, centerX - mouseX);
+              const force = (interactionRadius - distance) / interactionRadius;
+              pushX = Math.cos(angle) * force * 35;
+              pushY = Math.sin(angle) * force * 35;
+            }
+          }
+
+          const distToCatLight = Math.hypot(
+            catLightClientX - centerX,
+            catLightClientY - centerY
+          );
+          const nearCatLight =
+            isPageEntered && hasCatArrived && distToCatLight < catLightRadius;
+
+          let onCardRim = false;
+          for (let i = 0; i < cardRects.length; i++) {
+            const cRect = cardRects[i];
+            if (
+              centerX >= cRect.left + 12 &&
+              centerX <= cRect.right - 12 &&
+              Math.abs(centerY - cRect.top) < 15
+            ) {
+              onCardRim = true;
+              if (!nearMouse) {
+                pushY = -4;
+              }
+
+              // Occasionally settle a snowflake onto the glass rim away from the warm cat light
+              if (
+                !nearCatLight &&
+                !nearMouse &&
+                Math.abs(centerY - cRect.top) < 5 &&
+                now - lastSettleTime > 650 &&
+                Math.random() < 0.04
+              ) {
+                lastSettleTime = now;
+                spawnSettledSnowflake(
+                  glassCards[i],
+                  centerX - cRect.left,
+                  flake.textContent,
+                  flake.style.fontSize
+                );
+              }
+              break;
+            }
+          }
+
+          flake.classList.toggle("near-mouse", nearMouse);
+          flake.classList.toggle("on-card-rim", onCardRim);
+          flake.classList.toggle("near-cat-light", nearCatLight);
+          flake.style.translate =
+            pushX === 0 && pushY === 0 ? "0 0" : `${pushX}px ${pushY}px`;
+        });
+
+        animationFrameId = requestAnimationFrame(interactWithSnow);
+      }
+
+      function syncSnowState() {
+        const active = isSnowEnabled();
+
+        if (snowContainer) {
+          snowContainer.hidden = !active;
+        }
+
+        if (!active) {
+          document.querySelectorAll(".settled-snowflake").forEach((el) => el.remove());
+        }
+
+        if (snowToggleBtn) {
+          snowToggleBtn.setAttribute("aria-pressed", String(active));
+          snowToggleBtn.setAttribute(
+            "aria-label",
+            active ? "Turn snowfall off" : "Turn snowfall on"
+          );
+          snowToggleBtn.setAttribute(
+            "data-tooltip",
+            active ? "Snow: On" : "Snow: Off"
+          );
+        }
+
+        if (active) {
+          initSnowflakes();
+          if (animationFrameId === null) {
+            animationFrameId = requestAnimationFrame(interactWithSnow);
+          }
+        } else if (animationFrameId !== null) {
+          cancelAnimationFrame(animationFrameId);
+          animationFrameId = null;
+        }
+      }
+
+      if (desktopPointer.matches) {
+        window.addEventListener(
+          "mousemove",
+          (event) => {
+            mouseX = event.clientX;
+            mouseY = event.clientY;
+          },
+          { passive: true }
+        );
+
+        window.addEventListener("mouseout", (event) => {
+          if (!event.relatedTarget) {
+            mouseX = -1000;
+            mouseY = -1000;
+          }
+        });
+      }
+
+      if (snowToggleBtn) {
+        snowToggleBtn.addEventListener("click", () => {
+          const nextState = isSnowEnabled() ? "off" : "on";
+
+          if (nextState === "off") {
+            root.setAttribute("data-snow", "off");
+          } else {
+            root.removeAttribute("data-snow");
+          }
+
+          try {
+            localStorage.setItem("snow", nextState);
+          } catch (error) {
+            // Snowfall preference still applies for this session.
+          }
+
+          syncSnowState();
+        });
+      }
+
+      if (reducedMotion.addEventListener) {
+        reducedMotion.addEventListener("change", syncSnowState);
+      }
+      syncSnowState();
+
+      /* =========================================
+         CAT LOADING SCREEN + POST-STAGGER CAT HOP
+      ========================================= */
+      function triggerPageEntrance() {
+        isPageEntered = true;
+        if (container) {
+          container.classList.add("is-entered");
+        }
+
+        if (!cardCat || !glassCards.length) return;
+
+        if (reducedMotion.matches) {
+          placeCatOnCard(0, currentXRatio, false);
+          hasCatArrived = true;
+          cardCat.classList.add("is-ready");
+          return;
+        }
+
+        // Keep the cat's exact perch on #about aligned while the cards settle (2500ms)
+        const startTime = performance.now();
+        const syncDuration = 2500;
+
+        const syncEntrance = (now) => {
+          if (hasCatArrived) return;
+          placeCatOnCard(0, currentXRatio, false);
+          if (now - startTime < syncDuration) {
+            requestAnimationFrame(syncEntrance);
+          }
+        };
+
+        requestAnimationFrame(syncEntrance);
+
+        // Hop onto the About card right after the staggered tile entrance finishes
+        clearTimeout(entranceHopTimer);
+        entranceHopTimer = setTimeout(() => {
+          if (hasCatArrived) return;
+
+          placeCatOnCard(0, currentXRatio, false);
+          hasCatArrived = true;
+          cardCat.classList.add("is-ready", "is-arriving");
+          trackCatLightFor(850);
+          scheduleCatNap(8500);
+
+          setTimeout(() => {
+            spawnPawPrints(catPetBtn || cardCat);
+          }, 620);
+
+          setTimeout(() => {
+            cardCat.classList.remove("is-arriving");
+          }, 800);
+        }, 2500);
+      }
+
+      if (!loader) {
+        triggerPageEntrance();
+        return;
+      }
+
+      const messages = [
+        "Connecting paws to server... 🐾",
+        "Waking up the sleepy cat...",
+        "Searching for Abhro...",
+        "Establishing a purr-fect connection...",
+        "Almost there! 🐱"
+      ];
+
+      const messageEl = document.getElementById("loading-message");
+      let messageIndex = 0;
+      let isDismissed = false;
+      let autoHideTimer = null;
+
+      const messageInterval = setInterval(() => {
+        messageIndex = (messageIndex + 1) % messages.length;
+        if (messageEl) {
+          messageEl.textContent = messages[messageIndex];
+        }
+      }, 1200);
+
+      const hideLoader = () => {
+        if (isDismissed) return;
+        isDismissed = true;
+
+        clearInterval(messageInterval);
+        clearTimeout(autoHideTimer);
+
+        loader.classList.add("is-hidden");
+
+        // Smooth cross-dissolve overlap as the 1.1s loader fade-out clears
+        setTimeout(() => {
+          triggerPageEntrance();
+        }, reducedMotion.matches ? 0 : 420);
+
+        setTimeout(() => {
+          loader.remove();
+        }, reducedMotion.matches ? 20 : 1200);
+      };
+
+      loader.addEventListener("click", hideLoader);
+      loader.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " " || event.key === "Escape") {
+          event.preventDefault();
+          hideLoader();
+        }
+      });
+
+      const scheduleAutoHide = () => {
+        if (!isDismissed && autoHideTimer === null) {
+          autoHideTimer = setTimeout(hideLoader, 10000);
+        }
+      };
+
+      if (document.readyState === "complete") {
+        scheduleAutoHide();
+      } else {
+        window.addEventListener("load", scheduleAutoHide, { once: true });
+      }
+    })();
+  </script>
+</body>
+</html>
