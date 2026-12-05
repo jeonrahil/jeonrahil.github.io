@@ -327,17 +327,32 @@ body {
 
 .container .header,
 .container .glass-card,
-.container .tags li,
-.container .links a,
 .container footer {
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(14px);
+}
+
+.container .tags li,
+.container .links a {
+  opacity: 0;
+  transform: translateY(5px);
 }
 
 @keyframes tile-reveal {
   0% {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pill-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(5px);
   }
   100% {
     opacity: 1;
@@ -347,11 +362,15 @@ body {
 
 .container.is-entered .header,
 .container.is-entered .glass-card,
-.container.is-entered .tags li,
-.container.is-entered .links a,
 .container.is-entered footer {
   opacity: 1;
-  animation: tile-reveal 0.86s cubic-bezier(0.22, 1, 0.36, 1) var(--stagger-delay, 0s) backwards;
+  animation: tile-reveal 0.75s cubic-bezier(0.22, 1, 0.36, 1) var(--stagger-delay, 0s) backwards;
+}
+
+.container.is-entered .tags li,
+.container.is-entered .links a {
+  opacity: 1;
+  animation: pill-reveal 0.45s cubic-bezier(0.22, 1, 0.36, 1) var(--stagger-delay, 0s) backwards;
 }
 
 /* Section cards cascade one by one */
@@ -1183,7 +1202,7 @@ p {
 .tags li:hover,
 .links a:hover,
 .links a:focus-visible {
-  transform: translateY(-1.5px);
+  transform: translateY(-1px);
   background: var(--glass-bg-hover);
   border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
   color: var(--accent);
@@ -1191,8 +1210,18 @@ p {
   outline: none;
 }
 
+/* Prevent sticky hover jump after tapping on mobile */
+@media (hover: none) {
+  .container.is-entered .tags li:hover,
+  .container.is-entered .links a:hover,
+  .tags li:hover,
+  .links a:hover {
+    transform: none;
+  }
+}
+
 .links a:active {
-  transform: translateY(-1px) scale(0.98);
+  transform: translateY(0) scale(0.98);
 }
 
 .links a:hover .link-icon,
